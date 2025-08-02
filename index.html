@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<script src="https://kit.fontawesome.com/009860e372.js" crossorigin="anonymous"></script>
+
+<body>
+  <nav>
+    <div class="logo">
+      <img src="https://storage.googleapis.com/pr-newsroom-wp/1/2021/02/Spotify_Logo_RGB_White.png" alt="로고"
+        width="132px" id="logo" />
+    </div>
+    <div>
+      <a href="#" class="nav-item">Premium</a><a href="#" class="nav-item">Support</a><a href="#"
+        class="nav-item">Download</a> <span>|</span><a href="#" class="nav-item">Sign up</a><a href="#"
+        class="nav-item">Log in</a>
+      <button id="mode-toggle" class="nav-items">Color Mode</button>
+
+    </div>
+
+  </nav>
+  <main>
+    <div class="main-container">
+      <div class="headline">
+        <div class="headline-first">Listening is</div>
+        <div>everything</div>
+      </div>
+      <div class="subhead">
+        Millions of songs and podcasts. No credit card needed
+      </div>
+      <div class="button-area">
+        <button class="button-style">Get Spotify free</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-menu">
+        <div class="first-box">
+          <div class="imagesmenu logo">
+            <img src="https://storage.googleapis.com/pr-newsroom-wp/1/2021/02/Spotify_Logo_RGB_White.png" alt="로고"
+              width="132px" id="logo" />
+          </div>
+          <div class="menu1">
+            <div class="sub-title">COMPANY</div>
+            <a href="#" class="footer-menu-item">About</a>
+            <a href="#" class="footer-menu-item">Jobs</a>
+            <a href="#" class="footer-menu-item">For the Record</a>
+          </div>
+          <div class="menu2">
+            <div class="sub-title">COMMUNITIES</div>
+            <a href="#" class="footer-menu-item">For Artists</a>
+            <a href="#" class="footer-menu-item">Developers</a>
+            <a href="#" class="footer-menu-item">Advertising</a>
+            <a href="#" class="footer-menu-item">Investors</a>
+            <a href="#" class="footer-menu-item">Vendors </a>
+          </div>
+          <div class="menu3">
+            <div class="sub-title">USEFUL LINKS</div>
+            <a href="#" class="footer-menu-item">Support</a>
+            <a href="#" class="footer-menu-item">Web Player</a>
+            <a href="#" class="footer-menu-item">Free Mobile App</a>
+          </div>
+        </div>
+        <div class="second-box">
+          <div class="icon-box">
+            <i class="fa-brands fa-instagram icon"></i>
+          </div>
+          <div class="icon-box">
+            <i class="fa-brands fa-twitter icon"></i>
+          </div>
+          <div class="icon-box">
+            <i class="fa-brands fa-facebook icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="line1">
+        <i class="fa-solid fa-earth-americas"></i>
+        USA
+      </div>
+      <div class="line2">
+        <div>
+          <a href="#" class="second-line-item">Legal</a>
+          <a href="#" class="second-line-item">Privacy Center</a>
+          <a href="#" class="second-line-item">Privacy Policy</a>
+          <a href="#" class="second-line-item">Cookies</a>
+          <a href="#" class="second-line-item">About Ads</a>
+          <a href="#" class="second-line-item">Additional CA Privacy Disclisures</a>
+        </div>
+        <div>© 2021 Spotify AB</div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const toggleBtn = document.getElementById('mode-toggle');
+    toggleBtn.addEventListener('click', function () {
+      document.body.classList.toggle('white');
+      if (document.body.classList.contains('white')) {
+        toggleBtn.textContent = 'Dark Mode';
+      } else {
+        toggleBtn.textContent = 'White Mode';
+      }
+    });
+
+  </script>
+</body>
+
+</html>
+<!-- 컴퍼니나 커뮤니티 등 푸터에 있는 메뉴들을 누르면 그 하단에 있는 메뉴들이 드롭다운 되는 형식을 ㅗ만들어주고
+상단에 다크모드랑 화이트모드 나눠서 쓰게 만들고 로그인 버튼 누르면 로그인 창으로 이동 페이지 개발 
+상단에 프리미엄 서포트 다운로드 사이트인 로그인에 관련된 페이지 -->
